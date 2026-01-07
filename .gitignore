@@ -1,0 +1,83 @@
+# =============================================================================
+# Terraform
+# =============================================================================
+
+# Local .terraform directories
+.terraform/
+
+# .tfstate files
+*.tfstate
+*.tfstate.*
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Exclude override files as they are usually used to override resources locally
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Ignore CLI configuration files
+.terraformrc
+terraform.rc
+
+# Ignore .tfvars files (may contain secrets)
+# Include example files for reference
+*.tfvars
+!example.tfvars
+!*.tfvars.example
+
+# Lock file - uncomment if you want to include
+# .terraform.lock.hcl
+
+# =============================================================================
+# IDE / Editor
+# =============================================================================
+
+# VSCode
+.vscode/
+
+# JetBrains
+.idea/
+*.iml
+
+# Vim
+*.swp
+*.swo
+*~
+
+# =============================================================================
+# OS
+# =============================================================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# =============================================================================
+# その他
+# =============================================================================
+
+# Plan output files
+*.plan
+plan.out
+
+# Debug logs
+*.log
+
+# Test directories
+terraform-test/
+
+# Claude Code
+.claude/
